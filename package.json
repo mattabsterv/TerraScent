@@ -1,0 +1,31 @@
+{
+  "name": "insights-agrotech-api",
+  "version": "1.0.0",
+  "description": "API modular en Node.js para conectar con la base de datos Insights (SQL Server) y exponer datos climatológicos de la categoría Agrotech.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test:db": "node scripts/test-db.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mssql": "^10.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mssql",
+    "sqlserver",
+    "agrotech",
+    "weather"
+  ],
+  "author": "Antigravity AI",
+  "license": "ISC"
+}
